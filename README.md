@@ -2,7 +2,7 @@
 
 ![NoteForce: colored notes and checklists for Windows, macOS, Linux and Android](assets/billboard.png)
 
-Colored notes and checklists for Windows, macOS, Linux and Android. One account on all your devices, edits show up on the others within a couple of seconds. Free, no ads.
+Colored notes and checklists for Windows, macOS, Linux and Android. One account on all your devices, edits show up on the others in about 2 seconds. Free, with an optional one-time purchase of $5 (no subscription) for Pro. No ads.
 
 **Like NoteForce? [Support the project](https://app.lava.top/4179967925)** ([details](#support-the-project)) · [Русский ниже ↓](#русский)
 
@@ -28,7 +28,7 @@ The links always point to the latest version. All versions are in [Releases](htt
 1. **Colors.** 10 colors; notes can be filtered and sorted by color. With Pro, each of the 10 colors can get your own shade and name.
 2. **Checklists.** Drag items to reorder; checked items move to the bottom. “Check all” and “Delete checked” are in the note’s ⋮ menu.
 3. **Note password.** A locked note is encrypted on the device (AES-256-GCM); the server only receives ciphertext. You enter the password, a fingerprint (Android), Touch ID (Mac) or Windows Hello once: the note opens by itself as soon as the password is right. On a computer locked notes then stay open until you close the NoteForce window to the tray or quit the app (minimizing does not close them); on Android, until you leave the app.
-4. **Instant sync.** An edit on one device appears on your other devices a couple of seconds after you stop typing. Offline everything works as usual, and changes are sent when you are back online.
+4. **Sync in about 2 seconds.** An edit on one device appears on your other devices a couple of seconds after you stop typing. Offline everything works as usual, and changes are sent when you are back online.
 5. **Tray and autostart (Windows and macOS).** NoteForce can start at login and live in the system tray or the Mac menu bar. Its menu creates a note or a checklist right away.
 6. **Android widgets.** “Note” shows a chosen note on the home screen: tap a new widget to choose the note, the ⇄ button in the corner changes it. “Quick note” creates a text note or a checklist with one tap.
 
@@ -84,11 +84,16 @@ NoteForce is free and has no ads. If it helps you, you can say thanks with a don
 - Bank cards are accepted, including Russian ones (payment in rubles, SBP available), plus other methods the payment page offers.
 - Payments go through lava.top. A donation is voluntary and non-refundable.
 
+## Also by U-Said
+
+- [DuPanel](https://dupanel.dev/) — dual-pane file manager with F3–F8 keyboard shortcuts.
+- [FastRevers](https://fastrevers.com/) — fixes text typed in the wrong keyboard layout.
+
 ---
 
 ## Русский
 
-Цветные заметки и чек-листы для Windows, macOS, Linux и Android. Один аккаунт на всех устройствах, правки видны на остальных через пару секунд. Бесплатно, без рекламы.
+Цветные заметки и чек-листы для Windows, macOS, Linux и Android. Один аккаунт на всех устройствах, правки видны на остальных примерно через 2 секунды. Бесплатно, Pro — по желанию, разовая покупка за $5 (без подписки). Без рекламы.
 
 **Нравится NoteForce? [Поддержите проект донатом](https://app.lava.top/4179967925)** ([подробнее](#поддержать-проект))
 
@@ -114,7 +119,7 @@ NoteForce is free and has no ads. If it helps you, you can say thanks with a don
 1. **Цвета.** 10 цветов, заметки можно отфильтровать и отсортировать по цвету. С Pro у каждого из 10 цветов может быть свой оттенок и название.
 2. **Чек-листы.** Пункты перетаскиваются, отмеченные уходят вниз. В меню ⋮ заметки есть «Отметить все» и «Удалить отмеченные».
 3. **Пароль на заметки.** Содержимое заблокированной заметки шифруется на устройстве (AES-256-GCM), на сервер уходит только шифротекст. Пароль, отпечаток (Android), Touch ID (Mac) или Windows Hello вводится один раз: заметка открывается сама, как только пароль верный. Дальше на компьютере заблокированные заметки открываются без пароля, пока окно NoteForce не закрыто в трей или программа не завершена (сворачивание их не закрывает); на Android — пока вы не ушли из приложения.
-4. **Мгновенная синхронизация.** Правка на одном устройстве появляется на остальных через пару секунд после того, как вы перестали печатать. Без интернета всё работает как обычно, а изменения уходят на сервер при подключении.
+4. **Синхронизация примерно за 2 секунды.** Правка на одном устройстве появляется на остальных через пару секунд после того, как вы перестали печатать. Без интернета всё работает как обычно, а изменения уходят на сервер при подключении.
 5. **Трей и автозапуск (Windows и macOS).** Программа может запускаться при входе в систему и жить в трее или строке меню Mac. Из её меню можно сразу создать заметку или чек-лист.
 6. **Виджеты Android.** «Заметка» показывает выбранную заметку на рабочем столе: нажмите на новый виджет, чтобы выбрать её, а кнопкой ⇄ в углу смените. «Быстрая заметка» создаёт текст или чек-лист одним нажатием.
 
@@ -169,3 +174,8 @@ NoteForce бесплатный и без рекламы. Если програм
 - Можно выбрать готовую сумму ($5, $10, $50 или 50, 100, 500 ₽) или указать свою и оставить комментарий.
 - Принимаются банковские карты, в том числе российские (оплата в рублях, есть СБП), и другие способы, которые предложит страница оплаты.
 - Платёж проходит через платформу lava.top. Донат добровольный и не возвращается.
+
+### Другие программы U-Said
+
+- [DuPanel](https://dupanel.dev/) — двухпанельный файловый менеджер с клавишами F3–F8.
+- [FastRevers](https://fastrevers.com/) — исправляет текст, набранный не в той раскладке.
