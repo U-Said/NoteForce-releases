@@ -1,5 +1,5 @@
 # NoteForce
-<sub>v1.8.1</sub>
+<sub>v1.8.2</sub>
 
 ![NoteForce: colored notes and checklists for Windows, macOS, Linux and Android](assets/billboard.png)
 
@@ -9,20 +9,22 @@ Colored notes and checklists for Windows, macOS, Linux and Android. One account 
 
 **Quick guide:** [Stop texting yourself the grocery list](guides/windows-android-grocery-list.md) — type it on Windows and check it off on Android.
 
+[**Meeting notes in six languages**](guides/meeting-notes.md) — copy a template, capture decisions on your phone and finish the notes on your computer.
+
 ## Download
 
 | Platform | File |
 |---|---|
-| **Android** (almost every phone) | [NoteForce-arm64.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-arm64.apk)<br><sub>v1.8.1</sub> |
-| Android, universal | [NoteForce.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce.apk)<br><sub>v1.8.1</sub> |
-| **Windows 10/11** (Intel/AMD), installer | [NoteForce-Setup.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup.exe)<br><sub>v1.8.1</sub> |
-| **Windows 10/11** (Intel/AMD), portable | [NoteForce-Windows.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows.zip)<br><sub>v1.8.1</sub> |
-| **Windows 11 on ARM**, installer | [NoteForce-Setup-arm64.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup-arm64.exe)<br><sub>v1.8.1</sub> |
-| **Windows 11 on ARM** (Snapdragon: Surface Pro 11/12, Copilot+ PCs), portable | [NoteForce-Windows-arm64.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows-arm64.zip)<br><sub>v1.8.1</sub> |
-| **macOS 13 (Ventura) or later** (Apple Silicon and Intel), disk image | [NoteForce-macOS.dmg](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.dmg)<br><sub>v1.8.1</sub> |
-| **macOS 13 (Ventura) or later**, ZIP | [NoteForce-macOS.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.zip)<br><sub>v1.8.1</sub> |
-| **Linux** (x64), package for Ubuntu 22.04+, Debian 12+, Mint 21+ | [NoteForce-Linux.deb](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.deb)<br><sub>v1.8.1</sub> |
-| **Linux** (x64, desktops with GTK 3: Ubuntu 22.04+, Debian 12+, Fedora, Mint 21+ and others), portable | [NoteForce-Linux.tar.gz](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.tar.gz)<br><sub>v1.8.1</sub> |
+| **Android** (almost every phone) | [NoteForce-arm64.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-arm64.apk)<br><sub>v1.8.2</sub> |
+| Android, universal | [NoteForce.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce.apk)<br><sub>v1.8.2</sub> |
+| **Windows 10/11** (Intel/AMD), installer | [NoteForce-Setup.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup.exe)<br><sub>v1.8.2</sub> |
+| **Windows 10/11** (Intel/AMD), portable | [NoteForce-Windows.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows.zip)<br><sub>v1.8.2</sub> |
+| **Windows 11 on ARM**, installer | [NoteForce-Setup-arm64.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup-arm64.exe)<br><sub>v1.8.2</sub> |
+| **Windows 11 on ARM** (Snapdragon: Surface Pro 11/12, Copilot+ PCs), portable | [NoteForce-Windows-arm64.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows-arm64.zip)<br><sub>v1.8.2</sub> |
+| **macOS 13 (Ventura) or later** (Apple Silicon and Intel), disk image | [NoteForce-macOS.dmg](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.dmg)<br><sub>v1.8.2</sub> |
+| **macOS 13 (Ventura) or later**, ZIP | [NoteForce-macOS.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.zip)<br><sub>v1.8.2</sub> |
+| **Linux** (x64), package for Ubuntu 22.04+, Debian 12+, Mint 21+ | [NoteForce-Linux.deb](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.deb)<br><sub>v1.8.2</sub> |
+| **Linux** (x64, desktops with GTK 3: Ubuntu 22.04+, Debian 12+, Fedora, Mint 21+ and others), portable | [NoteForce-Linux.tar.gz](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.tar.gz)<br><sub>v1.8.2</sub> |
 
 **Android users of version 1.5 or earlier:** version 1.6 has to be installed once from scratch — see [Install and update](#install-and-update).
 
@@ -114,20 +116,22 @@ NoteForce is free and has no ads. If it helps you, you can say thanks with a don
 
 **Нравится NoteForce? [Поддержите проект донатом](https://app.lava.top/4179967925)** ([подробнее](#поддержать-проект))
 
+[**Шаблоны протокола встречи на шести языках**](guides/meeting-notes.md#русский) помогут записать решения на телефоне и закончить протокол на компьютере.
+
 ### Скачать
 
 | Платформа | Файл |
 |---|---|
-| **Android** (почти все телефоны) | [NoteForce-arm64.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-arm64.apk)<br><sub>v1.8.1</sub> |
-| Android, универсальный | [NoteForce.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce.apk)<br><sub>v1.8.1</sub> |
-| **Windows 10/11** (Intel/AMD), установщик | [NoteForce-Setup.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup.exe)<br><sub>v1.8.1</sub> |
-| **Windows 10/11** (Intel/AMD), портативная | [NoteForce-Windows.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows.zip)<br><sub>v1.8.1</sub> |
-| **Windows 11 на ARM**, установщик | [NoteForce-Setup-arm64.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup-arm64.exe)<br><sub>v1.8.1</sub> |
-| **Windows 11 на ARM** (Snapdragon: Surface Pro 11/12, Copilot+ PC), портативная | [NoteForce-Windows-arm64.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows-arm64.zip)<br><sub>v1.8.1</sub> |
-| **macOS 13 (Ventura) и новее** (Apple Silicon и Intel), образ диска | [NoteForce-macOS.dmg](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.dmg)<br><sub>v1.8.1</sub> |
-| **macOS 13 (Ventura) и новее**, ZIP | [NoteForce-macOS.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.zip)<br><sub>v1.8.1</sub> |
-| **Linux** (x64), пакет для Ubuntu 22.04+, Debian 12+, Mint 21+ | [NoteForce-Linux.deb](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.deb)<br><sub>v1.8.1</sub> |
-| **Linux** (x64, рабочий стол с GTK 3: Ubuntu 22.04+, Debian 12+, Fedora, Mint 21+ и другие), портативная | [NoteForce-Linux.tar.gz](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.tar.gz)<br><sub>v1.8.1</sub> |
+| **Android** (почти все телефоны) | [NoteForce-arm64.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-arm64.apk)<br><sub>v1.8.2</sub> |
+| Android, универсальный | [NoteForce.apk](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce.apk)<br><sub>v1.8.2</sub> |
+| **Windows 10/11** (Intel/AMD), установщик | [NoteForce-Setup.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup.exe)<br><sub>v1.8.2</sub> |
+| **Windows 10/11** (Intel/AMD), портативная | [NoteForce-Windows.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows.zip)<br><sub>v1.8.2</sub> |
+| **Windows 11 на ARM**, установщик | [NoteForce-Setup-arm64.exe](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Setup-arm64.exe)<br><sub>v1.8.2</sub> |
+| **Windows 11 на ARM** (Snapdragon: Surface Pro 11/12, Copilot+ PC), портативная | [NoteForce-Windows-arm64.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Windows-arm64.zip)<br><sub>v1.8.2</sub> |
+| **macOS 13 (Ventura) и новее** (Apple Silicon и Intel), образ диска | [NoteForce-macOS.dmg](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.dmg)<br><sub>v1.8.2</sub> |
+| **macOS 13 (Ventura) и новее**, ZIP | [NoteForce-macOS.zip](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-macOS.zip)<br><sub>v1.8.2</sub> |
+| **Linux** (x64), пакет для Ubuntu 22.04+, Debian 12+, Mint 21+ | [NoteForce-Linux.deb](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.deb)<br><sub>v1.8.2</sub> |
+| **Linux** (x64, рабочий стол с GTK 3: Ubuntu 22.04+, Debian 12+, Fedora, Mint 21+ и другие), портативная | [NoteForce-Linux.tar.gz](https://github.com/U-Said/NoteForce-releases/releases/latest/download/NoteForce-Linux.tar.gz)<br><sub>v1.8.2</sub> |
 
 **У кого на Android стоит версия 1.5 или более ранняя:** версию 1.6 нужно один раз установить заново — см. [Установка и обновление](#установка-и-обновление).
 
