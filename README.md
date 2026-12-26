@@ -7,6 +7,8 @@ Colored notes and checklists for Windows, macOS, Linux and Android. One account 
 
 **Like NoteForce? [Support the project](https://app.lava.top/4179967925)** ([details](#support-the-project)) · [Русский ниже ↓](#русский)
 
+**Quick guide:** [Stop texting yourself the grocery list](guides/windows-android-grocery-list.md) — type it on Windows and check it off on Android.
+
 ## Download
 
 | Platform | File |
