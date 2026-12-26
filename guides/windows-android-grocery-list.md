@@ -9,7 +9,7 @@ A synced list solves the screenshot problem. The trick is deciding which items d
 ## Take your list from Windows to Android
 
 1. [Open NoteForce in your browser](https://app.noteforce.app/) or [get the Windows app](https://apps.microsoft.com/detail/9PLPBDJND4GL?cid=nf_grocery_guide).
-2. Open **Account and sync**, select **Sign up** and confirm your email. A free account lets you sync your notes. Without an account, your notes stay on one device.
+2. In the browser, choose **Sign up** on the welcome screen. In the Windows app, open **Account and sync** and choose **Sign up**. Confirm your email to sync your notes for free. You can also use NoteForce without an account if you only need your notes on one device.
 3. Open [NoteForce on Android](https://noteforce.app/android-notes-on-pc?utm_source=github&utm_medium=guide&utm_campaign=grocery_list) and sign in with the same account. Make a checklist on the computer and open it on your phone.
 
 <p align="center">
