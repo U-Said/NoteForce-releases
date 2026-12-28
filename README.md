@@ -55,6 +55,7 @@ Everything above is free. Pro adds:
 - **Version history** — up to 10 earlier versions of each note, kept on your device; view and restore them.
 - **Daily backup** of your notes to a folder on your device (the 10 most recent are kept).
 - **PDF and printing.**
+- **Text formatting** — bold, italic, underline and 8 text colors in text notes.
 - **Spell check** — English and Russian at the same time (Windows, macOS, Android).
 
 **Price:** $4.99 a month or $19.99 once; in rubles 499 ₽ a month or 1990 ₽ once. Every account can try Pro free for 7 days, no card needed; the trial does not turn into a paid subscription. A subscription can be cancelled at any time in the app; Pro stays on until the end of the paid month. Full terms: [noteforce.app/pro-terms](https://noteforce.app/pro-terms).
@@ -162,6 +163,7 @@ NoteForce is free and has no ads. If it helps you, you can say thanks with a don
 - **История версий** — до 10 прежних версий каждой заметки на вашем устройстве, их можно посмотреть и восстановить.
 - **Ежедневная копия** заметок в папку на устройстве (хранятся 10 последних).
 - **PDF и печать.**
+- **Шрифт и цвет текста** — жирный, курсив, подчёркивание и 8 цветов в текстовых заметках.
 - **Проверка орфографии** — русский и английский одновременно (Windows, macOS, Android).
 
 **Цена:** $4.99 в месяц или $19.99 один раз; в рублях — 499 ₽ в месяц или 1990 ₽ один раз. На каждом аккаунте Pro можно 7 дней попробовать бесплатно, карта не нужна, и пробный период не превращается в платную подписку. Подписку можно отменить в любой момент в программе, Pro работает до конца оплаченного месяца. Полные условия: [noteforce.app/pro-terms](https://noteforce.app/pro-terms).
